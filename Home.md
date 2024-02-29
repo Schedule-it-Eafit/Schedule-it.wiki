@@ -1,10 +1,10 @@
 1. *Introduction*
 
-1.1. Purpose
+1.1. *Purpose*
 
 The purpose of developing or modifying the software is to enhance the organization and time management capabilities of university students by providing them with a web application that automatically schedules all their evaluations.
 
-1.2. Scope
+1.2. *Scope*
 
 a) The software product to be produced is a web-based application called "Schedule-It."
 
@@ -22,9 +22,9 @@ Benefits include:
 
 -Enhanced academic performance
 
-1.3. Product Overview
+1.3. *Product Overview*
 
-1.3.1. Product perspective
+1.3.1. *Product perspective*
 
 University Systems: Schedule-It relies on integration with university systems to retrieve student course schedules, academic calendars, and assessment information. It may need to interface with existing university databases or APIs to access this data.
 
@@ -36,7 +36,7 @@ Web Hosting Services: Schedule-It needs to be deployed on web hosting infrastruc
 
 User Authentication Systems: The application may leverage existing university authentication systems or implement its own user authentication mechanism. It needs to ensure secure access for students while protecting their personal information.
 
-1.3.2. Product functions
+1.3.2. *Product functions*
 
 Automatic Schedule Import: Allow users to automatically import their class schedules from university systems, utilizing data such as enrolled courses, class schedules, and evaluation dates.
 
@@ -48,7 +48,7 @@ Add Custom Evaluations: Provide users with the option to add custom evaluations,
 
 Synchronization with External Calendars: Offer the ability to sync the UniEval Scheduler calendar with popular external calendar applications such as Google Calendar, Outlook, iCal, etc.
 
-1.3.3. User characteristics
+1.3.3. *User characteristics*
 
 University Students:
 
@@ -58,27 +58,27 @@ Experience: Varied levels of experience with academic scheduling and time manage
 
 By considering these characteristics, the Schedule-It product can be designed and developed to accommodate the needs and preferences of its intended user groups, ultimately enhancing usability and user satisfaction.
 
-1.3.4. Limitations
+1.3.4. *Limitations*
 
-1.4. Definitions
+1.4. *Definitions*
 
-2. References
+2. *References*
 
-3. Specific requirements
+3. *Specific requirements*
 
-3.1. External interfaces
+3.1. *External interfaces*
 
-3.2. Functions
+3.2. *Functions*
 
-3.3. Usability requirements
+3.3. *Usability requirements*
 
-3.4. Performance requirements
+3.4. *Performance requirements*
 
-3.5. Logical database requirements
+3.5. *Logical database requirements*
 
-3.6. Design constraints
+3.6. *Design constraints*
 
-4. Video
+4. *Video*
 
 https://youtu.be/XIxxqEEZCTg?feature=shared
 
