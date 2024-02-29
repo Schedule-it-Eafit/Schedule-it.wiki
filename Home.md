@@ -80,3 +80,5 @@ By considering these characteristics, the Schedule-It product can be designed an
 
 4. Video
 
+https://youtu.be/XIxxqEEZCTg?feature=shared
+
