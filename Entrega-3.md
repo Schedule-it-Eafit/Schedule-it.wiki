@@ -21,3 +21,14 @@ Diseñado para gestionar la interacción entre profesores, estudiantes, materias
 ![Data model](https://github.com/Schedule-it-Eafit/Schedule-it/assets/133360368/c24cc80c-051d-452a-8d38-78ca27d0ab2b)
 
 Se muestra como se relaciona cada entidad para que pueda haber un correcto funcionamiento de la aplicación web.
+
+
+# Logo
+![logo](https://github.com/Schedule-it-Eafit/Schedule-it/assets/133360368/78d5282a-3df8-43ac-8582-b14b70ad608d)
+
+
+# Video
+
+
+
+# Project Management
