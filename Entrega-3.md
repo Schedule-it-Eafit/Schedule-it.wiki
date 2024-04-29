@@ -27,8 +27,12 @@ Se muestra como se relaciona cada entidad para que pueda haber un correcto funci
 ![logo](https://github.com/Schedule-it-Eafit/Schedule-it/assets/133360368/78d5282a-3df8-43ac-8582-b14b70ad608d)
 
 
-# Video
+# Repositorio
+https://github.com/Schedule-it-Eafit/Schedule-it
 
+
+# Video
+https://www.youtube.com/watch?v=nuk0su7YIO8
 
 
 # Project Management
