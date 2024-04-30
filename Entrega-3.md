@@ -36,3 +36,8 @@ https://www.youtube.com/watch?v=nuk0su7YIO8
 
 
 # Project Management
+Para la entrega #3 hemos avanzado diferentes funciones en equipo, se decidió que es mejor un desarrollo grupal al individual, ya que podemos avanzar de una manera más fluida.
+Se desarrolló la implementación de las características del calendario, además de empezar con la vinculación de la API a nuestra página web.
+se está planeando cómo se va a atacar el frontend y el desarrollo visual de este utilizando tecnologías como bootstrap, JavaScript y CSS, las cuales nos darán una mejor visualización al usuario. Ademas, hemos desarrollado los mapas pedidos para la entrega junto con el logo de nuestro proyecto schedule-it. 
+Se han tenido reuniones semanales para ver progreso y evaluar los siguientes puntos a entregar.
+Se actualizó el repositorio con la carpeta para que todos, en caso de perder algún documento, lo tengan ahí y solo sea descomprimir la carpeta 
